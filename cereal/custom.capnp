@@ -454,7 +454,25 @@ struct ModelDataV2SP @0xa1680744031fdb2d {
   }
 }
 
-struct CustomReserved10 @0xcb9fd56c7057593a {
+struct Navigationd @0xcb9fd56c7057593a {
+  upcomingTurn @0 :Text;
+  currentSpeedLimit @1 :UInt64;
+  bannerInstructions @2 :Text;
+  distanceToNextTurn @3 :Float64;
+  routeProgressPercent @4 :Float64;
+  distanceFromRoute @5 :Float64;
+  routePositionCumulative @6 :Float64;
+  distanceToEndOfStep @7 :Float64;
+  totalDistanceRemaining @8 :Float64;
+  totalTimeRemaining @9 :Float64;
+  allManeuvers @10 :List(Maneuver);
+  valid @11 :Bool;
+
+  struct Maneuver {
+    distance @0 :Float64;
+    type @1 :Text;
+    modifier @2 :Text;
+  }
 }
 
 struct CustomReserved11 @0xc2243c65e0340384 {
